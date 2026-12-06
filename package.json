@@ -1,0 +1,24 @@
+{
+  "name": "xocdia-live-hub",
+  "version": "1.0.0",
+  "description": "Xoc Dia Live Hub - SignalR WebSocket server with Flask REST API",
+  "main": "xocdia.py",
+  "scripts": {
+    "start": "python xocdia.py",
+    "dev": "python xocdia.py"
+  },
+  "keywords": [
+    "xocdia",
+    "signalr",
+    "websocket",
+    "flask",
+    "live-hub"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
